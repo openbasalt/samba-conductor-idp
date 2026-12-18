@@ -17,14 +17,14 @@ require (
 	github.com/openbasalt/samba-conductor-ad v0.0.0-20261113200708-1932970a636d
 	github.com/rs/cors v1.11.1
 	github.com/russellhaering/goxmldsig v1.6.1
-	github.com/zitadel/oidc/v3 v3.53.0
-	modernc.org/sqlite v1.63.0
+	github.com/zitadel/oidc/v3 v3.55.1
+	modernc.org/sqlite v1.64.0
 	rsc.io/qr v0.2.0
 )
 
 require (
 	github.com/Azure/go-ntlmssp v0.1.1 // indirect
-	github.com/bmatcuk/doublestar/v4 v4.10.4 // indirect
+	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/go-asn1-ber/asn1-ber v1.5.8 // indirect
