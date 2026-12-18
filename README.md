@@ -4,11 +4,13 @@ OpenID Connect provider and SAML 2.0 identity provider backed by Samba AD.
 Part of Samba Conductor v2; design in [docs/design.md](docs/design.md)
 and the family's [architecture.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/architecture.md).
 
-Container image: `docker.io/openbasalt/samba-conductor-idp`, tags `0.1.1` and `latest`, also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
+Container image: `docker.io/openbasalt/samba-conductor-idp`, tags `0.3.1` and `latest` (the containers release; conductor-idp 0.2.1 inside), also on `ghcr.io/openbasalt` with the same digests, see [containers.md](https://github.com/openbasalt/samba-conductor-docs/blob/main/containers.md).
 
-Status: 0.2.0 released on 2026-11-24 (signed tag `v0.2.0`, packages
-`0.2.0-1` in the APT `stable` suite and in basalt-tools), built with Go
-1.27.4; the container image above still carries 0.1.1. 0.2.0 closes the
+Status: 0.2.1 released (signed tag `v0.2.1`, packages `0.2.1-1` in the
+APT `stable` suite and in basalt-tools), a security update of 0.2.0 built
+with Go 1.27.5 (standard library fixes) and crewjam/saml 0.5.2; the
+container image above carries it. No configuration change from 0.2.0.
+0.2.0 closes the
 findings of a security review: e-mail addresses asserted only when unique
 in the directory, `email_verified` as a per-client opt-in, revocation of
 sessions and tokens on credential changes, second-factor enrollment by
