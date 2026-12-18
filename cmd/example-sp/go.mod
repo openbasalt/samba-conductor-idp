@@ -5,7 +5,7 @@
 // vulnerability gate: see docs/decisions.md D16. It is never packaged.
 module github.com/openbasalt/samba-conductor-idp/cmd/example-sp
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/beevik/etree v1.8.1
